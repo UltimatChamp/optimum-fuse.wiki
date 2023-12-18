@@ -23,6 +23,7 @@ Search _"OptimumFuse"_.<br>
 You can also choose a specific variant of the modpack. The modpack offers four variants: **FABRIC | QUILT | NEOFORGE | FORGE**.<br>
 ![image](https://github.com/UltimatChamp/optimum-fuse/assets/140878474/8e56b9a7-fd72-4a82-a4ba-ebcca930be2a)
 
+### 4) Run Minecraft
 Navigate back to **Home** and click on the modpack card.<br>
 ![image](https://github.com/UltimatChamp/optimum-fuse/assets/140878474/5f1f36df-74b9-4a12-8aec-cb3e23d33ce2)
 
