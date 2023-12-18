@@ -1,6 +1,3 @@
-<font><h2>Awesome Features:</h3>
-
-
 <center><b>Better<font color="pink">UI</font><br>
 <img src="https://wsrv.nl/?url=https://cdn.modrinth.com/data/nQYjpo27/images/1ee84293235d3dbca466836bf354487f23de61f6.png" width="325"> <img src="https://wsrv.nl/?url=https://cdn.modrinth.com/data/nQYjpo27/images/b29ee0156b9deca410a2d612be9404ec332fbaaa.jpeg" width="325"><br>
 <img src="https://wsrv.nl/?url=https://cdn.modrinth.com/data/nQYjpo27/images/97c8bd141dce06d6bcf82b44d296c99d6a1611b4.png" width="325"> <img src="https://wsrv.nl/?url=https://cdn.modrinth.com/data/nQYjpo27/images/e95c52c64ace68c5aba4a519082f4594858179cb.png" width="325">
