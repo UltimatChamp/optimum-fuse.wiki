@@ -3,7 +3,7 @@
 
 2) **ATLauncher:** <a href="https://apexminecrafthosting.com/how-to-play-modpacks-with-the-atlauncher/">How to Play Modpacks with the ATLauncher - Apex Hosting</a>
 
-3) **Prism Launcher:** <a href="https://docs.modrinth.com/modpacks/play#multimc-and-prism-launcher">#PrismLauncher and MultiMC | Playing Modpacks - Modrinth Knowledge Base</a>
+3) **Prism Launcher:** <a href="https://prismlauncher.org/wiki/help-pages/modrinth-platform/">Modrinth Platform - PrismLauuncher Wiki</a>
 
 ## Steps
 ### 1) Installing the Launcher
