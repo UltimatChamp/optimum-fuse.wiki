@@ -1,6 +1,4 @@
-# OptimumFuse
-
-  
+**OptimumFuse**
 
 <center>By<b> <a href="https://github.com/UltimatChamp"><img src="https://cdn-raw.modrinth.com/user/JRIVBRCT/4a1d0a6d70192b113d173d67a1a28b805a6a87ec.jpeg" width="20">UltimatChamp</b></a></center>
 
