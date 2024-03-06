@@ -83,6 +83,8 @@
 </details>
 
 # `1.9.6`
+<details>
+<summary>Fabric Changelog</summary>
 
 **Based on SimplyOptimized — `1.20.4-3.2.2`**
 
@@ -121,3 +123,4 @@
 
 - Better Recipe Book</b> _<small>(Ocassionally crashes while accessing the **Smithing Table**)</small>_ [**[bbfd3c0]**](https://github.com/UltimatChamp/optimum-fuse/commit/bbfd3c0)
 - **Configured** _<small>(Only required for **Held Item Tooltips** for Forge)</small>_ [**[e15d0c4]**](https://github.com/UltimatChamp/optimum-fuse/commit/e15d0c4)
+</details>
