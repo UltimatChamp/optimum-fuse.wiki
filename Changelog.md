@@ -1,4 +1,88 @@
-# 1.9.6
+# `1.9.7`
+<details>
+<summary>Fabric Changelog</summary>
+
+**Based on SimplyOptimized — `1.20.4-3.4.0`**
+
+**Detailed Changelog:** [**1.9.7 <-- 1.9.6**](https://github.com/UltimatChamp/optimum-fuse/compare/f765f6e...fa64665)
+
+**Notes/Changes**
+
+- Tweaked some **BadOptimizations** configs. _<small>(From **SimplyOptimized**)</small>_
+- Closes [**#6**](https://github.com/UltimatChamp/optimum-fuse/issues/6) and [**#7**](https://github.com/UltimatChamp/optimum-fuse/issues/7).
+
+<hr>
+
+**Added** [**[4f65b6f]**](https://github.com/UltimatChamp/optimum-fuse/commit/bbfd3c0)
+
+- <b>Auto Elytra
+- AutoElytraPanic
+- AutoTools
+- Sounds+M.R.U.
+
+<hr>
+
+**Updated** [**[b7e6a22]**](https://github.com/UltimatChamp/optimum-fuse/commit/bbfd3c0)
+
+- Better Command Block UI
+- Cherished Worlds
+- ModernFix
+- Puzzles Lib
+- EMF
+
+<hr>
+
+**Removed** [**[4f65b6f]**](https://github.com/UltimatChamp/optimum-fuse/commit/bbfd3c0)
+
+- Break Free</b> _<small>(Not required with **AutoTools** | Its other use seems to be redundant)</small>_
+- **JJElytraSwap** _<small>(Replaced with **Auto Elytra**)</small>_
+- **No Chat Reports** _<small>(Implemented in **ModernFix**)</small>_
+- **Switcheroo** _<small>(**ARCHIVED** | Caused issues/annoyances | Replaced with **AutoTools**)</small>_
+</details>
+
+<details>
+<summary>(Neo)Forge Changelog</summary>
+
+**Based on SimplyOptimized — `1.20.4-3.4.0`**
+
+**Notes/Changes**
+
+- Tweaked some **BadOptimizations** configs. _<small>(From **SimplyOptimized**)</small>_
+- Closes [**#6**](https://github.com/UltimatChamp/optimum-fuse/issues/6) and [**#7**](https://github.com/UltimatChamp/optimum-fuse/issues/7).
+
+<hr>
+
+**Added**
+- <b>AutoElytraPanic
+- AutoTools
+- Delete Worlds To Trash
+- ExtraSounds
+- GUI SimpleStylized</b> _<small>(Turned off by default)</small>_
+
+<hr>
+
+**Updated**
+- <b>Cake Chomps
+- Cherished Worlds
+- Connector Extras
+- Datapack/Gamerule Menus
+- EMF
+- ModernFix
+- Show Me Your Skin!
+- Translations for Sodium
+
+<hr>
+
+**Removed**
+
+- Break Free</b> _<small>(Not required with **AutoTools** | Its other use seems to be redundant)</small>_
+- **CIT Resewn** _<small>(Due to [**#8**](https://github.com/UltimatChamp/optimum-fuse/issues/8) | Replaced with **ForgeCIT**)</small>_
+- **No Chat Reports** _<small>(Implemented in **ModernFix**)</small>_
+- **Switcheroo** _<small>(**ARCHIVED** | Caused many issues/annoyances | Replaced with **AutoTools**)</small>_
+
+</details>
+
+# `1.9.6`
 
 **Based on SimplyOptimized — `1.20.4-3.2.2`**
 
