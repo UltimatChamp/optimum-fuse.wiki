@@ -1,3 +1,34 @@
+# `1.9.8`
+<details><summary>Fabric Changelog</summary>
+
+## Based on SimplyOptimized — `1.20.4-3.4.0`
+
+**Detailed Changelog:** [**1.9.8 <-- 1.9.7**](https://github.com/UltimatChamp/optimum-fuse/compare/fa64665...699b44f)
+
+### Notes/Changes
+
+- _Just some mod updates!_
+
+<hr>
+
+### Added
+
+- <b>Armortip
+
+<hr>
+
+### Updated
+
+- AutoTools
+- Bookshelf
+- Cloth Gamerules
+- Controlling
+- Fabric Language Kotlin
+- Show Me Your Skin!
+- Tips
+- Translations for Sodium
+</details>
+
 # `1.9.7`
 <details>
 <summary>Fabric Changelog</summary>
