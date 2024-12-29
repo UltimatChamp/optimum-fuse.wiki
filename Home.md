@@ -1,4 +1,4 @@
-# The wiki has moved to [here](https://ultimatchamp.github.io/optimum-fuse/)!
+# The wiki has moved to [here](https://moddedmc.org/en/project/optimum-fuse/docs)!
 
 **OptimumFuse**
 
